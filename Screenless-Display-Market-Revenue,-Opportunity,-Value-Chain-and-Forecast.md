@@ -2,8 +2,6 @@ The global [screenless display market](https://www.thebrainyinsights.com/report/
 
 Market Size and Growth Projections
 
-Several market research reports provide insights into the market's valuation and anticipated growth:
-
 The global screenless display market is expected to reach USD 16.05 billion by 2030, at a CAGR of 24.1% during the forecast period 2022 to 2030. The screenless display market has been growing owing to advancements in technologies. Furthermore, low power & space requirement coupled with enhanced privacy & security has driven the growth of the screenless display market during the forecast period.
 
 Key Market Drivers
