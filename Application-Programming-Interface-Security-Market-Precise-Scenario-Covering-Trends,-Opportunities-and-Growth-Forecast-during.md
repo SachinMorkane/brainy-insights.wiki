@@ -212,9 +212,6 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
--->
-
-<body link="#0563C1" vlink="#954F72">
 
 <a   href="https://sites.google.com/view/mediumchaintriglycerides-/home">https://sites.google.com/view/mediumchaintriglycerides-/home</a><br><br>
 <a   href="https://github.com/SachinMorkane/brainy-insights/wiki/Medium%E2%80%90Chain-Triglycerides-Market-Key-Players,-SWOT-Analysis,-Key-Indicators-and-Forecast">https://github.com/SachinMorkane/brainy-insights/wiki/Medium%E2%80%90Chain-Triglycerides-Market-Key-Players,-SWOT-Analysis,-Key-Indicators-and-Forecast</a><br><br>
